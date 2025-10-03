@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import Deletpopup from "../components/bill/Deletpopup";
 import PrintBillModal from "../components/bill/Printbillmodal";
 import PrintSucesspopup from "../components/bill/Printsucesspopup";
-import ProcessModalPopup from "../components/bill/ProcessModalPopup";
+import ProcessModalPopup from "../components/bill/Processmodalpopup";
 import SearchIcon from "../assets/image/icon/search.svg";
 import ArrowRight from "../assets/image/icon/arrowright.svg";
 import BillsList from "../data/bills/BillsData";
